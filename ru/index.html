@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Gridhack Protocol — неоновая головоломка о пробках</title>
-  <meta name="description" content="Разбери пробку на ночной стоянке: выпускай машины, сажай пассажиров по цвету и не займи все четыре стоянки. Пять районов, бесконечные уровни, Game Center. Головоломка для iPhone.">
+  <meta name="description" content="Разбери пробку на ночной парковке: выпускай машины, сажай пассажиров по цвету и не займи все четыре слота. Пять районов, бесконечные уровни, Game Center. Головоломка для iPhone.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://gridhackapp.github.io/ru/">
   <link rel="alternate" hreflang="x-default" href="https://gridhackapp.github.io/">
@@ -180,11 +180,11 @@
     <p class="eyebrow">Неоновая головоломка для iPhone</p>
     <h1 class="glitch" data-text="GRIDHACK">GRIDHACK</h1>
     <p class="protocol">PROTOCOL</p>
-    <p class="lead">Ночь, ливень, забитая стоянка. Выпускай машины по одной, сажай пассажиров по цвету и не дай четырём стоянкам переполниться. Пять районов, и в каждом — свои уровни.</p>
+    <p class="lead">Ночь, ливень, забитая парковка. Выпускай машины по одной, сажай пассажиров по цвету и не дай четырём слотам переполниться. Пять районов, и в каждом — свои уровни.</p>
     <div class="cta"><a class="btn" href="#play">Сыграть в демо</a><a class="btn ghost" href="#how">Как играть</a></div>
   </div>
 
-  <div class="stage"><div data-y="-.1" data-m="-6"><div class="phone"><img src="../assets/ru/screen-hero.webp" width="640" height="1391" alt="Уровень на ночной стоянке под дождём: машины с кибер-кузовами, сверху стоянки P1–P4 и две закрытые P5–P6, у перехода очередь пассажиров" fetchpriority="high"></div></div></div>
+  <div class="stage"><div data-y="-.1" data-m="-6"><div class="phone"><img src="../assets/ru/screen-hero.webp" width="640" height="1391" alt="Уровень на ночной парковке под дождём: машины с кибер-кузовами, сверху слоты P1–P4 и два закрытых P5–P6, у перехода очередь пассажиров" fetchpriority="high"></div></div></div>
 
   <div class="hud c-level" data-y="-.3" data-m="26"><small>Уровень</small><b>2</b></div>
   <div class="hud c-count" data-y="-.46" data-m="38"><small>Район</small><b class="district">Неоновая ночь</b></div>
@@ -200,28 +200,28 @@
   <section class="how wrap" id="how">
     <div class="pin">
       <div class="demo" id="demo">
-        <div class="slots" id="slots" aria-label="Стоянки"></div>
+        <div class="slots" id="slots" aria-label="Слоты"></div>
         <div class="queue" id="queue" aria-label="Очередь пассажиров"></div>
-        <div class="lot" id="lot" role="group" aria-label="Стоянка шесть на шесть"></div>
+        <div class="lot" id="lot" role="group" aria-label="Парковка шесть на шесть"></div>
         <div class="say"><p id="say" aria-live="polite"></p>
           <div class="keys"><button class="btn small ghost" id="hint" type="button">Подсказка</button><button class="btn small ghost" id="reset" type="button">Заново</button></div>
         </div>
       </div>
     </div>
     <div class="steps">
-      <div class="step" data-step="0"><span class="num">01</span><h2>Нажми — и машина уедет</h2><p>Каждая машина смотрит в одну из сторон. Нажатие выпускает её вперёд, к краю стоянки, а оттуда — на свободную стоянку у тротуара.</p></div>
+      <div class="step" data-step="0"><span class="num">01</span><h2>Нажми — и машина уедет</h2><p>Каждая машина смотрит в одну из сторон. Нажатие выпускает её вперёд, к краю парковки, а оттуда — в свободный слот у тротуара.</p></div>
       <div class="step" data-step="1"><span class="num">02</span><h2>Путь должен быть свободен</h2><p>Если впереди стоит другая машина, твоя только вздрогнет. Ищи, кто кого запер, и распутывай с краю.</p></div>
-      <div class="step" data-step="2"><span class="num">03</span><h2>Всего четыре стоянки</h2><p>P1–P4 — всё место у тротуара. Машина ждёт там своих пассажиров и уезжает, когда заполнится. Пятую и шестую можно открыть за кредиты или ролик — даже когда пробка уже победила.</p></div>
-      <div class="step" data-step="3"><span class="num">04</span><h2>Цвет к цвету</h2><p>Первый в очереди садится только в машину своего цвета. Займёшь все стоянки не теми машинами — пробка победила.</p></div>
-      <div class="step" data-step="4" id="play"><span class="num">05</span><h2>Твой ход</h2><p>Распутай стоянку целиком. Застрял — нажми «Подсказка». В демо мест в машинах меньше, чем в игре: 2, 3 и 4, а механик и бустеров нет.</p></div>
+      <div class="step" data-step="2"><span class="num">03</span><h2>Всего четыре слота</h2><p>P1–P4 — всё место у тротуара. Машина ждёт там своих пассажиров и уезжает, когда заполнится. Пятый и шестой слот можно открыть за кредиты или ролик — даже когда пробка уже победила.</p></div>
+      <div class="step" data-step="3"><span class="num">04</span><h2>Цвет к цвету</h2><p>Первый в очереди садится только в машину своего цвета. Займёшь все слоты не теми машинами — пробка победила.</p></div>
+      <div class="step" data-step="4" id="play"><span class="num">05</span><h2>Твой ход</h2><p>Распутай парковку целиком. Застрял — нажми «Подсказка». В демо мест в машинах меньше, чем в игре: 2, 3 и 4, а механик и бустеров нет.</p></div>
     </div>
   </section>
 
   <section class="numbers" id="screens">
-    <div class="run a" data-x="-.34" aria-hidden="true">∞ уровней · 5 районов · 8 направлений · 4 стоянки · ∞ уровней · 5 районов · 8 направлений · 4 стоянки ·</div>
+    <div class="run a" data-x="-.34" aria-hidden="true">∞ уровней · 5 районов · 8 направлений · 4 слота · ∞ уровней · 5 районов · 8 направлений · 4 слота ·</div>
     <div class="run b" data-x=".3" aria-hidden="true">ливень · неон · пробка · ливень · неон · пробка · ливень · неон · пробка ·</div>
     <div class="wrap trio">
-      <figure class="reveal" data-y=".06"><div class="phone"><img src="../assets/ru/screen-level.webp" width="640" height="1391" loading="lazy" alt="Уровень на ночной стоянке: Мама Тэн из профсоюза такси комментирует пробку, ниже машины под дождём и стоянки P1–P4"></div><figcaption><b>Смена на стоянке</b>Каждый уровень собран генератором и проверен решателем. По ходу смены в эфир выходят персонажи.</figcaption></figure>
+      <figure class="reveal" data-y=".06"><div class="phone"><img src="../assets/ru/screen-level.webp" width="640" height="1391" loading="lazy" alt="Уровень на ночной парковке: Мама Тэн из профсоюза такси комментирует пробку, ниже машины под дождём и слоты P1–P4"></div><figcaption><b>Смена на парковке</b>Каждый уровень собран генератором и проверен решателем. По ходу смены в эфир выходят персонажи.</figcaption></figure>
       <figure class="reveal" data-y="-.1"><div class="phone"><img src="../assets/ru/screen-map.webp" width="640" height="1391" loading="lazy" alt="Голографическая карта города: пять районов в своих неоновых цветах"></div><figcaption><b>Карта районов</b>Пять районов со своими уровнями и счётчиком. Выбирай любой, «Играть» продолжит последний.</figcaption></figure>
       <figure class="reveal" data-y=".12"><div class="phone"><img src="../assets/ru/screen-styles.webp" width="640" height="1391" loading="lazy" alt="Тот же уровень с ретро-кузовами: округлые машины с хромом и круглыми фарами"></div><figcaption><b>Кузова и окраски</b>Заводской, ретро, спорт или кибер — кузов получают все машины на уровне, окраска ложится поверх.</figcaption></figure>
     </div>
@@ -240,13 +240,13 @@
   </section>
 
   <section class="mechanics wrap" id="mechanics">
-    <h2>Стоянка усложняется. <span>Новые правила — по мере роста.</span></h2>
+    <h2>Парковка усложняется. <span>Новые правила — по мере роста.</span></h2>
     <p class="lead-in">Каждую механику игра показывает, когда она впервые попадётся, — и объясняет её персонаж.</p>
     <div class="mgrid">
       <article class="reveal" style="--k:var(--cyan)"><small>с 5-го уровня</small><h3>Подземная парковка</h3><p>Из люка один за другим поднимаются новые машины — пока не уедет последняя.</p></article>
       <article class="reveal" style="--k:var(--red)"><small>редкий вызов</small><h3>Экстренный вызов</h3><p>Пожарная, скорая или полиция должны выехать за отведённые секунды. Их экипаж садится сам.</p></article>
       <article class="reveal" style="--k:var(--green)"><small>с 8-го уровня</small><h3>Зарядка</h3><p>Машина не сдвинется, пока не дотикает счётчик над крышей. Каждая выпущенная машина — в зачёт.</p></article>
-      <article class="reveal" style="--k:var(--yellow)"><small>с 12-го уровня</small><h3>Фудтрак</h3><p>Палатка с едой посреди стоянки. Свернётся сама, когда уедет несколько машин. Продавец огрызается.</p></article>
+      <article class="reveal" style="--k:var(--yellow)"><small>с 12-го уровня</small><h3>Фудтрак</h3><p>Палатка с едой посреди парковки. Свернётся сама, когда уедет несколько машин. Продавец огрызается.</p></article>
       <article class="reveal" style="--k:var(--magenta)"><small>с 15-го уровня</small><h3>Хамелеон</h3><p>Пассажир в радужной короне сядет на любое свободное место — в самую полную машину.</p></article>
       <article class="reveal" style="--k:var(--orange)"><small>с 20-го уровня</small><h3>Блокиратор</h3><p>Машина под замком. Заполни машину того же цвета — и блокиратор снимут.</p></article>
       <article class="reveal" style="--k:var(--purple)"><small>с 25-го уровня</small><h3>Нетерпеливый</h3><p>Пассажир с таймером. Заставишь ждать — уйдёт в хвост очереди, а ты потеряешь часть оплаты.</p></article>
@@ -263,7 +263,7 @@
       <article class="vcard reveal" data-tilt><div class="vpic"><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#van"/></svg></div><h3>Фургон</h3><dl><div><dt>Места</dt><dd data-count="6">6</dd></div><div><dt>Длина</dt><dd>2 клетки</dd></div></dl></article>
       <article class="vcard reveal" data-tilt><div class="vpic"><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#bus"/></svg></div><h3>Автобус</h3><dl><div><dt>Места</dt><dd data-count="10">10</dd></div><div><dt>Длина</dt><dd>3 клетки</dd></div></dl></article>
     </div>
-    <p class="note">Автобус увозит больше пассажиров, но запирает пол-стоянки. Восемь направлений: машины стоят и по диагонали. На вызов приезжают пожарная машина размером с автобус, скорая-фургон и полиция-легковушка — со своим экипажем.</p>
+    <p class="note">Автобус увозит больше пассажиров, но запирает пол-парковки. Восемь направлений: машины стоят и по диагонали. На вызов приезжают пожарная машина размером с автобус, скорая-фургон и полиция-легковушка — со своим экипажем.</p>
     <ul class="styles" aria-label="Кузова">
       <li><b>Заводской</b>Стандартные кузова</li>
       <li><b>Ретро</b>Округлые кузова 50-х, хром и круглые фары</li>
@@ -282,10 +282,10 @@
       </div>
       <div class="track" id="track">
         <article class="sign" style="--k:var(--cyan)"><h3>Каждый уровень решаем</h3><p>Генератор ставит машины так, что обратный порядок — готовое решение, а решатель проверяет очередь пассажиров.</p></article>
-        <article class="sign" style="--k:var(--magenta)"><h3>Уровни не кончаются</h3><p>Уровень строится из номера и района: та же пара — та же стоянка. Сложность растёт с каждым.</p></article>
+        <article class="sign" style="--k:var(--magenta)"><h3>Уровни не кончаются</h3><p>Уровень строится из номера и района: та же пара — та же парковка. Сложность растёт с каждым.</p></article>
         <article class="sign" style="--k:var(--yellow)"><h3>Бустеры</h3><p>Подсказка ИИ, откат хода, сканер всей очереди и дрон-эвакуатор, который снимает машину поверх пробки.</p></article>
         <article class="sign" style="--k:var(--green)"><h3>Гараж</h3><p>Рентген-визор подсвечивает свободные машины, заначка копит кредиты, резервный слот выручает раз в несколько уровней.</p></article>
-        <article class="sign" style="--k:var(--red)"><h3>Час пик</h3><p>Три трудных уровня подряд без помощи — и крупная награда в конце.</p></article>
+        <article class="sign" style="--k:var(--red)"><h3>Ночная смена</h3><p>Три трудных уровня подряд без помощи — и крупная награда в конце.</p></article>
         <article class="sign" style="--k:var(--purple)"><h3>Game Center</h3><p>38 достижений, таблицы лидеров и серия побед по дням. Бонус за вход растёт к седьмому дню.</p></article>
         <article class="sign" style="--k:var(--cyan)"><h3>Сюжет</h3><p>Ты — оператор, который разгребает парковки, пока корпорации спят. Долг Грифону сам себя не отработает.</p></article>
         <article class="sign" style="--k:var(--magenta)"><h3>Ливень и неон</h3><p>Ночной город на RealityKit: дождь, отражения в лужах, свет фар на мокром асфальте и свой саундтрек.</p></article>
@@ -325,6 +325,6 @@
   </defs>
 </svg>
 
-<script type="application/json" id="texts">{"vehicle":"{0} {1}, едет {2}","kind":{"car":"машина","van":"фургон","bus":"автобус"},"color":{"car":{"red":"красная","blue":"синяя","green":"зелёная","yellow":"жёлтая","purple":"фиолетовая","orange":"оранжевая"},"van":{"red":"красный","blue":"синий","green":"зелёный","yellow":"жёлтый","purple":"фиолетовый","orange":"оранжевый"},"bus":{"red":"красный","blue":"синий","green":"зелёный","yellow":"жёлтый","purple":"фиолетовый","orange":"оранжевый"}},"dir":{"up":"вверх","down":"вниз","left":"влево","right":"вправо"},"swatch":{"blue":"Синий","red":"Красный","green":"Зелёный","yellow":"Жёлтый","purple":"Фиолетовый","orange":"Оранжевый"},"start":"Нажми на машину, чей путь свободен.","blocked":"Путь занят: впереди другая машина.","full":"Все четыре стоянки заняты.","win":"Стоянка пуста. Пробка разобрана!","lose":"Пробка победила: первому пассажиру некуда сесть. Нажми «Заново».","leaving":"Едет на стоянку…","left":"На стоянке осталось машин: {0}.","tryLit":"Попробуй подсвеченную.","stuck":"Отсюда уже не выбраться. Нажми «Заново».","yourMove":"Твой ход: распутай всю стоянку.","tour":["Красная машина смотрит вверх, путь свободен.","Синюю запер жёлтый автобус.","Машины занимают стоянки P1–P4.","Пассажиры садятся только в свой цвет."]}</script>
+<script type="application/json" id="texts">{"vehicle":"{0} {1}, едет {2}","kind":{"car":"машина","van":"фургон","bus":"автобус"},"color":{"car":{"red":"красная","blue":"синяя","green":"зелёная","yellow":"жёлтая","purple":"фиолетовая","orange":"оранжевая"},"van":{"red":"красный","blue":"синий","green":"зелёный","yellow":"жёлтый","purple":"фиолетовый","orange":"оранжевый"},"bus":{"red":"красный","blue":"синий","green":"зелёный","yellow":"жёлтый","purple":"фиолетовый","orange":"оранжевый"}},"dir":{"up":"вверх","down":"вниз","left":"влево","right":"вправо"},"swatch":{"blue":"Синий","red":"Красный","green":"Зелёный","yellow":"Жёлтый","purple":"Фиолетовый","orange":"Оранжевый"},"start":"Нажми на машину, чей путь свободен.","blocked":"Путь занят: впереди другая машина.","full":"Все четыре слота заняты.","win":"Парковка пуста. Пробка разобрана!","lose":"Пробка победила: первому пассажиру некуда сесть. Нажми «Заново».","leaving":"Едет в слот…","left":"На парковке осталось машин: {0}.","tryLit":"Попробуй подсвеченную.","stuck":"Отсюда уже не выбраться. Нажми «Заново».","yourMove":"Твой ход: распутай всю парковку.","tour":["Красная машина смотрит вверх, путь свободен.","Синюю запер жёлтый автобус.","Машины занимают слоты P1–P4.","Пассажиры садятся только в свой цвет."]}</script>
 </body>
 </html>
